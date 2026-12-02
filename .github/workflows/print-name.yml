@@ -4,4 +4,5 @@ jobs:
   print-name:
     runs-on: ubuntu-latest
     steps:
-      - echo "Success"
+      - name: print sucess message
+        run: echo "success"
